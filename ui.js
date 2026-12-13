@@ -5,7 +5,7 @@ root.dataset.theme=pref('portfolio-theme')==='light'?'light':'dark';
 function mode(){one('#theme').textContent=root.dataset.theme==='dark'?(lang==='de'?'Heller Modus':'Light mode'):(lang==='de'?'Dunkler Modus':'Dark mode')}
 function render(){
  root.lang=lang;
- document.title=lang==='de'?'Saman Karimi | KI, Technik & Betrieb':'Saman Karimi | AI, Engineering & Operations';
+ document.title=lang==='de'?'Saman Karimi | Künstliche Intelligenz, Daten & Technik':'Saman Karimi | Artificial Intelligence, Data & Engineering';
  all('[data-de]').forEach(n=>{n.dataset.en??=n.textContent;n.textContent=n.dataset[lang]});
  all('a[download]').forEach((a,i)=>{const label=(lang==='de'?'PDF herunterladen: ':'Download PDF: ')+all('.pad h3')[i].textContent;a.title=label;a.setAttribute('aria-label',label)});
  all('.file a[target]').forEach((a,i)=>a.setAttribute('aria-label',all('.pad h3')[i].textContent+' '+a.textContent));

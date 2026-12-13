@@ -57,6 +57,27 @@ h4{color:var(--aqua);font-size:17px}
 .pad .tag{font-size:clamp(11px,.8vw,13px)}
 @media(max-width:850px){.pad h3{min-height:0}}
 @media(max-width:480px){.actions a:last-child{padding-inline:3px}.rows,.panel,.pad{overflow-wrap:anywhere}h1,h2,h3:lang(de){hyphens:auto}}
+.highlights{display:flex;list-style:none;padding:0;margin:0 0 25px;align-items:stretch}
+.highlights li{display:flex;flex-direction:column;gap:4px;line-height:1.35;color:var(--muted);font-size:clamp(13px,1vw,16px)}
+.highlights li+li{border-left:1px solid var(--line);padding-left:clamp(14px,1.65vw,30px)}
+.highlights li:not(:last-child){padding-right:clamp(14px,1.65vw,30px)}
+.highlights strong{font-size:clamp(21px,1.65vw,28px);font-weight:650;letter-spacing:-.03em;color:var(--aqua)}
+.rows small{display:block;color:var(--muted);font-size:15px;margin-top:3px}
+.rows b{flex:none;align-self:center}
+.tools{border-top:1px solid var(--line);padding:16px 0;color:var(--muted)}
+@media(max-width:610px){
+ .rows b{align-self:flex-start}
+ .highlights{display:grid;grid-template-columns:1fr 1.24fr 1fr;margin-bottom:20px}
+ .highlights li{font-size:12px;min-width:0;overflow-wrap:anywhere;hyphens:auto}
+ .highlights strong{font-size:18px}
+ .highlights li+li{padding-left:8px}
+ .highlights li:not(:last-child){padding-right:8px}
+}
+@media(max-width:480px){
+ #profile .highlights{display:flex;flex-direction:column;gap:7px}
+ #profile .highlights li{display:grid;grid-template-columns:74px 1fr;align-items:baseline;gap:6px;border:0;padding:0;font-size:13px}
+ #profile .highlights strong{font-size:16px}
+}
 /* Motion is decorative. All content stays visible without JavaScript. */
 body{isolation:isolate}
 .constellation{
